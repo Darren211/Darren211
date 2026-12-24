@@ -25,3 +25,12 @@
 
 **[Interview Prep](https://github.com/Darren211/interview-prep)** &nbsp; `后端笔记`<br>
 面试复盘涵盖 [Go 并发](https://github.com/Darren211/interview-prep/blob/dev/面经/go/runtime.md)、[Redis](https://github.com/Darren211/interview-prep/blob/dev/面经/数据库/redis/core.md) 和 [系统设计](https://github.com/Darren211/interview-prep/blob/dev/面经/系统设计/scenarios.md)。
+
+## 贡献日历
+
+<picture>
+  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/Darren211/Darren211/output/snake-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Darren211/Darren211/output/snake.svg" width="100%" alt="贪吃蛇沿着过去一年的 GitHub 贡献日历移动，折线显示每周贡献总数">
+</picture>
+
+每格代表过去一年中的一天，折线显示每周贡献量。[查看我的公开提交记录 →](https://github.com/search?q=author%3ADarren211+is%3Apublic&type=commits&s=committer-date&o=desc)
