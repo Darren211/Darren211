@@ -1,0 +1,47 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '17 0,12 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/contributions.yml
+      - scripts/contributions.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - name: Draw the public contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/contributions.py "$RUNNER_TEMP/calendar"
+      - name: Publish changed images on the output branch
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin refs/heads/output; then
+            git fetch --no-tags --depth=1 origin refs/heads/output
+            git switch -c output FETCH_HEAD
+          else
+            git switch --orphan output
+          fi
+          cp "$RUNNER_TEMP/calendar/"{snake,snake-mobile}.svg .
+          git add -- snake.svg snake-mobile.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'chore: refresh contribution calendar'
+            git push origin HEAD:refs/heads/output
+          fi
