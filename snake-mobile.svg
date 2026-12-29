@@ -414,6 +414,7 @@
 <rect x="425" y="101" width="14" height="14" rx="3" fill="#93a5ea" fill-opacity=".17"/>
 <rect x="443" y="-7" width="14" height="14" rx="3" fill="#93a5ea" fill-opacity=".17"/>
 <rect x="443" y="11" width="14" height="14" rx="3" fill="#93a5ea" fill-opacity=".17"/>
+<rect x="443" y="29" width="14" height="14" rx="3" fill="#93a5ea" fill-opacity=".17"/>
 <g clip-path="url(#board1)"><use href="#player" transform="translate(-486 0)"/></g>
 <path d="M-7 165 L0 165 L18 165 L36 165 L54 165 L72 165 L90 165 L108 165 L126 165 L144 165 L162 165 L180 165 L198 165 L216 165 L234 165 L252 165 L270 165 L288 165 L306 158.6 L324 165 L342 165 L360 165 L378 158.6 L396 165 L414 165 L432 133 L450 165 L457 165Z" fill="url(#dawn)"/><path d="M-7 165 L0 165 L18 165 L36 165 L54 165 L72 165 L90 165 L108 165 L126 165 L144 165 L162 165 L180 165 L198 165 L216 165 L234 165 L252 165 L270 165 L288 165 L306 158.6 L324 165 L342 165 L360 165 L378 158.6 L396 165 L414 165 L432 133 L450 165 L457 165" fill="none" stroke="#fd9a90" stroke-width="2" stroke-linejoin="round"/>
 <circle cx="306" cy="158.6" r="3.6" fill="#ffe3a3"/>
